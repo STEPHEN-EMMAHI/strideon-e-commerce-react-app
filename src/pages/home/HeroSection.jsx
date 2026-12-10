@@ -30,7 +30,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="flex justify-center mt-12">
+      <div className="flex justify-center mt-16">
         <Button
           classname={`border border-[#171717] p-3 rounded-2xl font-bold text-white bg-amber-900 inline-flex items-center gap-4`}
         >
