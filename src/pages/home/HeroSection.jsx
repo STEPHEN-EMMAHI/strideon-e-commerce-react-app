@@ -10,7 +10,7 @@ import { ArrowRight } from "lucide-react";
 export default function Hero() {
   return (
     <section>
-      <div className="mt-12">
+      <div className="mt-8">
         <h1 className="font-bold text-4xl text-[#171717] text-center px-6 leading-snug">
           <span className="text-amber-800">Built for every step</span> of your
           day
@@ -30,7 +30,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="flex justify-center mt-16">
+      <div className="flex justify-center mt-12">
         <Button
           classname={`border border-[#171717] p-3 rounded-2xl font-bold text-white bg-amber-900 inline-flex items-center gap-4`}
         >
@@ -39,7 +39,7 @@ export default function Hero() {
       </div>
 
       {/* trusty */}
-      <div className="grid grid-cols-3 mt-12 px-4">
+      <div className="grid grid-cols-3 mt-24 px-4">
         <p className="flex flex-col items-center text-center gap-2">
           <span>
             <ShieldCheck size={24} strokeWidth={1.8} />
