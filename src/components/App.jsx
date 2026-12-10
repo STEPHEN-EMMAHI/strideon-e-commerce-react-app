@@ -1,5 +1,5 @@
 import { Route, Routes } from "react-router";
-import Home from "../pages/HomePage";
+import Home from "../pages/home/HomePage";
 import ShoppingCart from "../pages/ShoppingCartPage";
 import Products from "../pages/ProductsPage";
 
