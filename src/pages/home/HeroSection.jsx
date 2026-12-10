@@ -5,6 +5,7 @@ import heroImg from "../../assets/heroImg.png";
 import { ShieldCheck } from "lucide-react";
 import { Truck } from "lucide-react";
 import { Headset } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -31,14 +32,14 @@ export default function Hero() {
 
       <div className="flex justify-center mt-16">
         <Button
-          classname={`border border-[#171717] p-3 rounded-2xl font-bold text-white bg-amber-900`}
+          classname={`border border-[#171717] p-3 rounded-2xl font-bold text-white bg-amber-900 inline-flex items-center gap-4`}
         >
-          Shop Now
+          Shop Now {<ArrowRight size={25} strokeWidth={2} />}
         </Button>
       </div>
 
       {/* trusty */}
-      <div className="grid grid-cols-3 mt-8 px-4">
+      <div className="grid grid-cols-3 mt-12 px-4">
         <p className="flex flex-col items-center text-center gap-2">
           <span>
             <ShieldCheck size={24} strokeWidth={1.8} />
