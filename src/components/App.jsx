@@ -1,10 +1,14 @@
 import { Route, Routes } from "react-router";
-import HomePage from "../pages/HomePage";
+import Home from "../pages/HomePage";
+import ShoppingCart from "../pages/ShoppingCartPage";
+import Products from "../pages/ProductsPage";
 
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<HomePage />} />
+      <Route path="/" element={<Home />} />
+      <Route path="/cart" element={<ShoppingCart />} />
+      <Route path="/products" element={<Products />} />
     </Routes>
   );
 }
