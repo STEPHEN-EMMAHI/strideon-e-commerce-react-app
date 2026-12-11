@@ -2,9 +2,6 @@ import Button from "../../components/Button";
 import heroImg from "../../assets/heroImg.png";
 
 /* lucide react imports */
-import { ShieldCheck } from "lucide-react";
-import { Truck } from "lucide-react";
-import { Headset } from "lucide-react";
 import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
@@ -36,30 +33,6 @@ export default function Hero() {
         >
           Shop Now {<ArrowRight size={25} strokeWidth={2} />}
         </Button>
-      </div>
-
-      {/* trusty */}
-      <div className="grid grid-cols-3 mt-24 px-4">
-        <p className="flex flex-col items-center text-center gap-2">
-          <span>
-            <ShieldCheck size={24} strokeWidth={1.8} />
-          </span>
-          <span className="text-sm leading-tight">Secure Payments</span>
-        </p>
-
-        <p className="flex flex-col items-center text-center gap-2">
-          <span>
-            <Truck size={24} strokeWidth={1.8} />
-          </span>
-          <span className="text-sm leading-tight">Fast Delivery</span>
-        </p>
-
-        <p className="flex flex-col items-center text-center gap-2">
-          <span>
-            <Headset size={24} strokeWidth={1.8} />
-          </span>
-          <span className="text-sm leading-tight">24/7 Support</span>
-        </p>
       </div>
     </section>
   );
