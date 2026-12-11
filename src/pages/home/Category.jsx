@@ -12,7 +12,7 @@ export default function Category() {
           <li key={item.id} className="flex flex-col items-center">
             <img src={item.img} alt={item.alt} width="150" height="150" />
 
-            <p className="mb-4">{item.name}</p>
+            <p className="mb-4 text-sm">{item.name}</p>
 
             <button className="text-sm rounded-2xl flex gap-2 items-center">
               <span>{item.note}</span>
