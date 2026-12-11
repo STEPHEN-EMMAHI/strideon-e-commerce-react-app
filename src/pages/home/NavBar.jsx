@@ -1,5 +1,5 @@
 import Logo from "../../components/Logo";
-import ShoppingCart from "../../components/ShoppingCart";
+import Cart from "../../components/Cart";
 import HamburgerMenu from "./HamburgerMenu";
 
 export default function NavBar() {
@@ -8,7 +8,7 @@ export default function NavBar() {
       <Logo />
 
       <div className="flex flex-nowrap gap-6 items-center">
-        <ShoppingCart />
+        <Cart />
         <HamburgerMenu />
       </div>
     </nav>
