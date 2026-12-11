@@ -1,5 +1,7 @@
 import { items } from "../../../data/data";
 
+import { ArrowUpRight } from "lucide-react";
+
 export default function Category() {
   return (
     <section className="mt-18 px-4 text-xl mb-4">
@@ -7,11 +9,20 @@ export default function Category() {
 
       <ul className="grid grid-cols-2 items-center gap-4">
         {items.map((item) => (
-          <li key={item.id}>
+          <li key={item.id} className="flex flex-col items-center">
             <img src={item.img} alt={item.alt} width="150" height="150" />
-            <button className="text-sm border p-3 bg-amber-900 text-white rounded-2xl">
-              {item.note}
+
+            <button className="text-sm rounded-2xl flex gap-2 items-center">
+              <span>{item.note}</span>
+              <span>
+                <ArrowUpRight size={20} />
+              </span>
             </button>
+
+            <span
+              aria-hidden="true"
+              className="mt-2 w-36 border-t border-dashed border-current"
+            />
           </li>
         ))}
       </ul>
