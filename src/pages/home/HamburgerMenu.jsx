@@ -1,7 +1,10 @@
+/* imports from lucide react */
+import { Menu } from "lucide-react";
+
 export default function HamburgerMenu() {
   return (
     <div>
-      <button type="button">ACC</button>
+      <Menu size={28} strokeWidth={2} />
     </div>
   );
 }
