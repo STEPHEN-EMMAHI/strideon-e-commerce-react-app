@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section>
+    <section className="pt-16">
       <div className="mt-8">
         <h1 className="font-bold text-4xl text-[#171717] text-center px-6 leading-snug">
           <span className="text-amber-800">Built for every step</span> of your
