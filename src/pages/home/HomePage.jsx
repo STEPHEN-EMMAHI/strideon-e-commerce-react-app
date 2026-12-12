@@ -31,12 +31,13 @@ export default function Home() {
 
                 <p className="mb-4 text-sm">{item.name}</p>
 
-                <div>
-                  <div className="text-sm flex items-center bg-amber-900 text-white">
-                    <span className="p-2">Add To Cart</span>
-                    <button className="border px-3 py-2.5">+</button>
-                    <button className="border px-3 py-2.5">-</button>
-                  </div>
+                <div className="text-sm flex items-center gap-4">
+                  <button className="border px-4 py-2.5 bg-amber-900 text-white">
+                    +
+                  </button>
+                  <button className="border px-4 py-2.5 bg-amber-900 text-white">
+                    -
+                  </button>
                 </div>
               </li>
             ))}
