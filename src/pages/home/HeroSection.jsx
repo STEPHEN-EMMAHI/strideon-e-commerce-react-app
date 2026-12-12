@@ -22,7 +22,7 @@ export default function Hero() {
         <img
           src={heroImg}
           alt="A shoe image"
-          className="w-full h-80 object-cover"
+          className="w-full h-85 object-cover"
           loading="lazy"
         />
       </div>

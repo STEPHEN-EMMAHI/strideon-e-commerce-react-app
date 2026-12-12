@@ -1,5 +1,4 @@
 import { items } from "../../../data/data";
-
 import { ArrowUpRight } from "lucide-react";
 
 export default function Category() {
@@ -15,7 +14,7 @@ export default function Category() {
             <p className="mb-4 text-sm">{item.name}</p>
 
             <button className="text-sm rounded-2xl flex gap-2 items-center">
-              <span>{item.note}</span>
+              <span>{item.description}</span>
               <span>
                 <ArrowUpRight size={20} />
               </span>
