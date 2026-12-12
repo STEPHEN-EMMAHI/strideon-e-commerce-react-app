@@ -4,10 +4,9 @@ import Hero from "./HeroSection";
 import NavBar from "./NavBar";
 
 /* lucide react imports */
-/* import { ShieldCheck } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 import { Truck } from "lucide-react";
 import { Headset } from "lucide-react";
- */
 
 export default function Home() {
   return (
@@ -20,6 +19,7 @@ export default function Home() {
       <main>
         <Category />
 
+        {/* featured products */}
         <section className="mt-18 px-4 text-xl mb-4">
           <h2 className="text-center">Featured Products</h2>
           <ul className="grid grid-cols-2 items-center gap-4">
@@ -41,6 +41,39 @@ export default function Home() {
               </li>
             ))}
           </ul>
+        </section>
+
+        {/* why shop with us */}
+        <section className="mt-18 px-4 text-xl">
+          <h2 className="text-center">Why Shop With Us</h2>
+
+          <div className="grid grid-cols-3 pt-8">
+            <div className="flex flex-col items-center text-center gap-2">
+              <span>
+                <ShieldCheck size={24} strokeWidth={1.8} />
+              </span>
+              <span className="leading-tight">Secure Payments</span>
+            </div>
+
+            <div className="flex flex-col items-center text-center gap-2">
+              <span>
+                <Truck size={24} strokeWidth={1.8} />
+              </span>
+              <span className="leading-tight">Fast Delivery</span>
+            </div>
+
+            <div className="flex flex-col items-center text-center gap-2">
+              <span>
+                <Headset size={24} strokeWidth={1.8} />
+              </span>
+              <span className="leading-tight">24/7 Support</span>
+            </div>
+          </div>
+        </section>
+
+        {/* customer testimonials */}
+        <section className="mt-8 px-4 text-xl mb-4">
+          <h2 className="text-center">Customer Testimonials</h2>
         </section>
       </main>
     </div>
