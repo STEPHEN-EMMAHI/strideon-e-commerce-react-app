@@ -44,27 +44,27 @@ export default function Home() {
         </section>
 
         {/* why shop with us */}
-        <section className="mt-18 px-4 text-xl">
-          <h2 className="text-center">Why Shop With Us</h2>
+        <section className="mt-18 px-4 text-sm">
+          <h2 className="text-center text-xl">Why Shop With Us</h2>
 
-          <div className="grid grid-cols-3 pt-8">
-            <div className="flex flex-col items-center text-center gap-2">
+          <div className="grid grid-cols-3 pt-8 gap-3">
+            <div className="flex flex-col items-center text-center gap-2 border p-4 rounded-2xl">
               <span>
-                <ShieldCheck size={24} strokeWidth={1.8} />
+                <ShieldCheck size={24} strokeWidth={1.8} color="brown" />
               </span>
               <span className="leading-tight">Secure Payments</span>
             </div>
 
-            <div className="flex flex-col items-center text-center gap-2">
+            <div className="flex flex-col items-center text-center gap-2 border p-4 rounded-2xl">
               <span>
-                <Truck size={24} strokeWidth={1.8} />
+                <Truck size={24} strokeWidth={1.8} color="brown" />
               </span>
               <span className="leading-tight">Fast Delivery</span>
             </div>
 
-            <div className="flex flex-col items-center text-center gap-2">
+            <div className="flex flex-col items-center text-center gap-2 border p-4 rounded-2xl">
               <span>
-                <Headset size={24} strokeWidth={1.8} />
+                <Headset size={24} strokeWidth={1.8} color="brown" />
               </span>
               <span className="leading-tight">24/7 Support</span>
             </div>
@@ -72,7 +72,7 @@ export default function Home() {
         </section>
 
         {/* customer testimonials */}
-        <section className="mt-8 px-4 text-xl mb-4">
+        <section className="mt-16 px-4 text-xl mb-4">
           <h2 className="text-center">Customer Testimonials</h2>
         </section>
       </main>
