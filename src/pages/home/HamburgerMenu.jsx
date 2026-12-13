@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 /* imports from lucide react */
 import { Menu } from "lucide-react";
@@ -7,6 +7,12 @@ import { X } from "lucide-react";
 export default function HamburgerMenu() {
   // controlling the opening and closing of hamburger menu
   const [openHamburgerMenu, setOpenHamburgerMenu] = useState(false);
+
+  useEffect(() => {
+    if (openHamburgerMenu) document.body.style.overflow = "hidden";
+
+    return () => (document.body.style.overflow = "");
+  }, [openHamburgerMenu]);
 
   return (
     <>
