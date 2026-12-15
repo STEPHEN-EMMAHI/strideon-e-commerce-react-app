@@ -1,5 +1,6 @@
 import { items } from "../../../data/data";
 import Category from "./Category";
+import Footer from "./Footer";
 import Hero from "./HeroSection";
 import NavBar from "./NavBar";
 
@@ -7,6 +8,7 @@ import NavBar from "./NavBar";
 import { ShieldCheck } from "lucide-react";
 import { Truck } from "lucide-react";
 import { Headset } from "lucide-react";
+import Testimonials from "./Testimonials";
 
 export default function Home() {
   return (
@@ -72,11 +74,15 @@ export default function Home() {
           </div>
         </section>
 
-        {/* customer testimonials */}
+        <Testimonials />
+
+        {/* new arrivals */}
         <section className="mt-16 px-4 text-xl mb-4">
-          <h2 className="text-center">Customer Testimonials</h2>
+          <h2 className="text-center">New Arrivals</h2>
         </section>
       </main>
+
+      <Footer />
     </div>
   );
 }

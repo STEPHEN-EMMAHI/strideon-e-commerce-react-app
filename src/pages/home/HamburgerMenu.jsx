@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 /* imports from lucide react */
 import { Menu } from "lucide-react";
 import { X } from "lucide-react";
+import { NavLink } from "react-router";
 
 export default function HamburgerMenu() {
   // controlling the opening and closing of hamburger menu
@@ -35,10 +36,9 @@ export default function HamburgerMenu() {
         </div>
 
         <ul className="flex flex-col justify-center items-center gap-8 mt-16">
-          <li>About</li>
-          <li>Category</li>
-          <li>Featured</li>
-          <li>Award Winning</li>
+          <NavLink to="/about">About</NavLink>
+          {/* <NavLink to="category">Category</NavLink>
+          <NavLink>Featured</NavLink> */}
         </ul>
       </div>
     </>
