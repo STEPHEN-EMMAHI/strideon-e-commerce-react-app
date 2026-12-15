@@ -1,5 +1,8 @@
 import { useEffect, useState } from "react";
 
+/* imports from lucide react */
+import { LoaderCircle } from "lucide-react";
+
 export default function Testimonials() {
   const [customers, setCustomer] = useState([]);
   const [error, setError] = useState(false);
@@ -29,6 +32,16 @@ export default function Testimonials() {
     fetchCustomerTestimonials();
   }, []);
 
+  if (isLoading) {
+    return (
+      <div className="flex min-h-screen items-center justify-center">
+        <LoaderCircle size={24} className="animate-spin" />
+      </div>
+    );
+  }
+
+  if (error) return <p className="text-center">Testimonials failed to load</p>;
+
   return (
     <section className="mt-16 px-4 text-xl mb-4">
       <h2 className="text-center">Customer Testimonials</h2>
@@ -38,7 +51,7 @@ export default function Testimonials() {
           return (
             <li
               className="flex flex-col items-center gap-3 border-none shadow-md rounded-2xl p-3 bg-[#ebebeb] basis-full shrink-0 snap-start"
-              key={customer.id.value}
+              key={index}
             >
               <img
                 src={customer.picture.medium}

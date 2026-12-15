@@ -51,21 +51,21 @@ export default function Home() {
           <h2 className="text-center text-xl">Why Shop With Us</h2>
 
           <div className="grid grid-cols-3 pt-8 gap-3">
-            <div className="flex flex-col items-center text-center gap-2 border p-4 rounded-2xl">
+            <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">
               <span>
                 <ShieldCheck size={24} strokeWidth={1.8} color="brown" />
               </span>
               <span className="leading-tight">Secure Payments</span>
             </div>
 
-            <div className="flex flex-col items-center text-center gap-2 border p-4 rounded-2xl">
+            <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">
               <span>
                 <Truck size={24} strokeWidth={1.8} color="brown" />
               </span>
               <span className="leading-tight">Fast Delivery</span>
             </div>
 
-            <div className="flex flex-col items-center text-center gap-2 border p-4 rounded-2xl">
+            <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">
               <span>
                 <Headset size={24} strokeWidth={1.8} color="brown" />
               </span>
