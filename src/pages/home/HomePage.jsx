@@ -77,11 +77,6 @@ export default function Home() {
         </section>
 
         <Testimonials />
-
-        {/* new arrivals */}
-        <section className="mt-16 px-4 text-xl mb-4">
-          <h2 className="text-center">New Arrivals</h2>
-        </section>
       </main>
 
       <Footer />
