@@ -1,4 +1,4 @@
-import { items } from "../../../data/data";
+import { featured_items } from "../../../data/data";
 import Category from "./Category";
 import Footer from "./Footer";
 import Hero from "./HeroSection";
@@ -25,11 +25,13 @@ export default function Home() {
         <section className="mt-18 px-4 text-xl mb-4">
           <h2 className="text-center">Featured Products</h2>
           <ul className="grid grid-cols-2 items-center gap-4">
-            {items.map((item) => (
+            {featured_items.map((item) => (
               <li key={item.id} className="flex flex-col items-center">
-                <p className="text-sm">⭐{item.badge}</p>
-
                 <img src={item.img} alt={item.alt} width="150" height="150" />
+
+                <p className="text-sm">
+                  <span>{item.rating}</span>
+                </p>
 
                 <p className="mb-4 text-sm">{item.name}</p>
 

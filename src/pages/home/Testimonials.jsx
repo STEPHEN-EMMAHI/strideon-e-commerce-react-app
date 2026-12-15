@@ -18,7 +18,6 @@ export default function Testimonials() {
         });
         if (!response.ok) throw new Error("Failed to load avatars");
         const data = await response.json();
-        console.log(data);
         setCustomer(data.results);
       } catch (err) {
         if (err.name === "AbortError") return;
