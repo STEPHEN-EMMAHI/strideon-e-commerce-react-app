@@ -33,11 +33,11 @@ export default function Testimonials() {
     <section className="mt-16 px-4 text-xl mb-4">
       <h2 className="text-center">Customer Testimonials</h2>
 
-      <ul className="grid grid-cols-3 py-8 gap-4">
+      <ul className="mx-auto flex w-[70vw] snap-x snap-mandatory gap-4 overflow-x-scroll py-8 [scrollbar-color:#6b7280_#e5e7eb] [&::-webkit-scrollbar]:h-2 [&::-webkit-scrollbar-track]:bg-gray-200 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-gray-500">
         {customers.map((customer, index) => {
           return (
             <li
-              className="flex flex-col items-center gap-3 border rounded-2xl p-3 bg-amber-50"
+              className="flex flex-col items-center gap-3 border-none shadow-md rounded-2xl p-3 bg-[#ebebeb] basis-full shrink-0 snap-start"
               key={customer.id.value}
             >
               <img
@@ -46,10 +46,34 @@ export default function Testimonials() {
                 className="rounded-full"
               />
               <h4>{customer.name.first}</h4>
-              <p>
-                {index === 0 && "Honest Reviews"}
-                {index === 1 && "Honest Reviews"}
-                {index === 2 && "Honest Reviews"}
+              <p className="text-sm text-center">
+                {index === 0 && (
+                  <span>
+                    ⭐⭐⭐⭐⭐
+                    <em className="block">
+                      I enjoyed their great services and the fast delivery
+                    </em>
+                  </span>
+                )}
+                {index === 1 && (
+                  <span>
+                    ⭐⭐⭐⭐
+                    <em className="block">
+                      Bought one of their shoes last two years and is still
+                      serving me well. Obviously one of the best places to buy
+                      products
+                    </em>
+                  </span>
+                )}
+                {index === 2 && (
+                  <span>
+                    ⭐⭐⭐⭐⭐
+                    <em className="block">
+                      Will strongly recommend them to anyone because of their
+                      great customer care
+                    </em>
+                  </span>
+                )}
               </p>
             </li>
           );
