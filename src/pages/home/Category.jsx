@@ -1,10 +1,11 @@
+import { NavLink } from "react-router";
 import { items } from "../../../data/data";
 import { ArrowUpRight } from "lucide-react";
 
 export default function Category() {
   return (
     <section className="mt-18 px-4 text-xl mb-4">
-      <h2 className="text-center">Shop By Category</h2>
+      <h2 className="text-center text-3xl">Shop By Category</h2>
 
       <ul className="grid grid-cols-2 items-center gap-4">
         {items.map((item) => (
@@ -13,12 +14,15 @@ export default function Category() {
 
             <p className="mb-4 text-sm">{item.name}</p>
 
-            <button className="text-sm rounded-2xl flex gap-2 items-center">
+            <NavLink
+              to="/products"
+              className="text-sm rounded-2xl flex gap-2 items-center"
+            >
               <span>{item.description}</span>
               <span>
                 <ArrowUpRight size={20} />
               </span>
-            </button>
+            </NavLink>
 
             <span
               aria-hidden="true"

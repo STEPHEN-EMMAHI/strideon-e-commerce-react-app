@@ -38,9 +38,9 @@ export default function HamburgerMenu() {
         <ul className="flex flex-col justify-center items-center gap-8 mt-16">
           <NavLink to="/products">Shop All</NavLink>
           <NavLink to="/products">Explore New Arrivals</NavLink>
-          <NavLink to="/">Category</NavLink>
-          <NavLink to="/">New Arrivals</NavLink>
-          <NavLink to="/">Featured Products</NavLink>
+          <NavLink to="/products">Category</NavLink>
+          <NavLink to="/products">New Arrivals</NavLink>
+          <NavLink to="/products">Featured Products</NavLink>
           <NavLink to="/about">About Us</NavLink>
           <NavLink to="/">Contact Us</NavLink>
           <NavLink to="/cart">My Cart</NavLink>
