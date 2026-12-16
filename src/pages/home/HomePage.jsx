@@ -24,8 +24,8 @@ export default function Home() {
           <Category />
         </Reveal>
 
+        {/* featured products */}
         <Reveal>
-          {/* featured products */}
           <section className="mt-18 px-4 text-xl mb-4">
             <h2 className="text-center">Featured Products</h2>
             <ul className="grid grid-cols-2 items-center gap-4">
@@ -56,7 +56,7 @@ export default function Home() {
         <Reveal>
           {/* why shop with us */}
           <section className="mt-18 px-4 text-sm">
-            <h2 className="text-center text-xl">Why Shop With Us</h2>
+            <h2 className="text-center">Why Shop With Us</h2>
 
             <div className="grid grid-cols-3 pt-8 gap-3">
               <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">

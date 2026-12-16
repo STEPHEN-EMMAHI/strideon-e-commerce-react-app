@@ -43,7 +43,7 @@ export default function Testimonials() {
 
   return (
     <section className="mt-16 px-4 text-xl mb-4">
-      <h2 className="text-center">Customer Testimonials</h2>
+      <h2 className="text-center">Testimonials</h2>
 
       <ul className="mx-auto flex w-[70vw] snap-x snap-mandatory gap-4 overflow-x-scroll py-8 [scrollbar-color:#6b7280_#e5e7eb] [&::-webkit-scrollbar]:h-2 [&::-webkit-scrollbar-track]:bg-gray-200 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-gray-500">
         {customers.map((customer, index) => {

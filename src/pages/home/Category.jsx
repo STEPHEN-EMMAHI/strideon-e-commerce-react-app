@@ -5,7 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 export default function Category() {
   return (
     <section className="mt-18 px-4 text-xl mb-4">
-      <h2 className="text-center text-3xl">Shop By Category</h2>
+      <h2 className="text-center">Shop By Category</h2>
 
       <ul className="grid grid-cols-2 items-center gap-4">
         {items.map((item) => (
