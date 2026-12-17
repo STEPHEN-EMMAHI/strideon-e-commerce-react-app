@@ -9,7 +9,12 @@ import decoWomen from "../src/assets/deco-women-featured.png";
 import formalShoeFeatured from "../src/assets/formal-shoe-featured.png";
 import havanaFeaturedHeel from "../src/assets/heels-havana-featured.png";
 
-export const items = [
+/* activity picture imports */
+import jogging from "../src/assets/jogging-one-activity.jpg";
+import dressInStyle from "../src/assets/dress-in-style-activity.jpg";
+import dressInStyleTwo from "../src/assets/dress-in-style-two-activity.jpg";
+
+export const category_items = [
   {
     id: crypto.randomUUID(),
     img: sneaker,
@@ -69,5 +74,24 @@ export const featured_items = [
     name: "heels",
     rating: "⭐⭐⭐⭐⭐",
     alt: "A photo of a heel",
+  },
+];
+
+/* activity images here */
+export const activity_items = [
+  {
+    id: crypto.randomUUID(),
+    img: jogging,
+    alt: "A photo of a man jogging",
+  },
+  {
+    id: crypto.randomUUID(),
+    img: dressInStyle,
+    alt: "A photo of a lady dressed in style",
+  },
+  {
+    id: crypto.randomUUID(),
+    img: dressInStyleTwo,
+    alt: "A photo of a lady dresses in style",
   },
 ];

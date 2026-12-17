@@ -5,11 +5,9 @@ import Hero from "./HeroSection";
 import NavBar from "./NavBar";
 
 /* lucide react imports */
-import { ShieldCheck } from "lucide-react";
-import { Truck } from "lucide-react";
-import { Headset } from "lucide-react";
 import Testimonials from "./Testimonials";
 import Reveal from "../../components/Reveal";
+import Activity from "./Activity";
 
 export default function Home() {
   return (
@@ -27,7 +25,7 @@ export default function Home() {
         {/* featured products */}
         <Reveal>
           <section className="mt-18 px-4 text-xl mb-4">
-            <h2 className="text-center">Featured Products</h2>
+            <h2 className="text-center font-bold">Featured Products</h2>
             <ul className="grid grid-cols-2 items-center gap-4">
               {featured_items.map((item) => (
                 <li key={item.id} className="flex flex-col items-center">
@@ -54,33 +52,7 @@ export default function Home() {
         </Reveal>
 
         <Reveal>
-          {/* why shop with us */}
-          <section className="mt-18 px-4 text-sm">
-            <h2 className="text-center">Why Shop With Us</h2>
-
-            <div className="grid grid-cols-3 pt-8 gap-3">
-              <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">
-                <span>
-                  <ShieldCheck size={24} strokeWidth={1.8} color="brown" />
-                </span>
-                <span className="leading-tight">Secure Payments</span>
-              </div>
-
-              <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">
-                <span>
-                  <Truck size={24} strokeWidth={1.8} color="brown" />
-                </span>
-                <span className="leading-tight">Fast Delivery</span>
-              </div>
-
-              <div className="flex flex-col items-center text-center gap-2 shadow-md p-8 rounded-2xl bg-[#f8f6f6]">
-                <span>
-                  <Headset size={24} strokeWidth={1.8} color="brown" />
-                </span>
-                <span className="leading-tight">24/7 Support</span>
-              </div>
-            </div>
-          </section>
+          <Activity />
         </Reveal>
 
         <Reveal>
