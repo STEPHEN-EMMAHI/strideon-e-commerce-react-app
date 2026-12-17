@@ -1,16 +1,22 @@
 import { NavLink } from "react-router";
-import { items } from "../../../data/data";
+import { category_items } from "../../../data/data";
 import { ArrowUpRight } from "lucide-react";
 
 export default function Category() {
   return (
     <section className="mt-18 px-4 text-xl mb-4">
-      <h2 className="text-center">Shop By Category</h2>
+      <h2 className="text-center font-bold">Shop By Category</h2>
 
       <ul className="grid grid-cols-2 items-center gap-4">
-        {items.map((item) => (
+        {category_items.map((item) => (
           <li key={item.id} className="flex flex-col items-center">
-            <img src={item.img} alt={item.alt} width="150" height="150" />
+            <img
+              src={item.img}
+              alt={item.alt}
+              width="150"
+              height="150"
+              loading="lazy"
+            />
 
             <p className="mb-4 text-sm">{item.name}</p>
 
