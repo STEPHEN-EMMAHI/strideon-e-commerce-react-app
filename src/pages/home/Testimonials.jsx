@@ -54,8 +54,9 @@ export default function Testimonials() {
             >
               <img
                 src={customer.picture.medium}
-                alt=""
+                alt={customer.alt}
                 className="rounded-full"
+                loading="lazy"
               />
               <h4>{customer.name.first}</h4>
               <p className="text-sm text-center">

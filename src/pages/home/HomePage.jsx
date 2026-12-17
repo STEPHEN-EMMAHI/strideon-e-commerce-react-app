@@ -29,7 +29,13 @@ export default function Home() {
             <ul className="grid grid-cols-2 items-center gap-4">
               {featured_items.map((item) => (
                 <li key={item.id} className="flex flex-col items-center">
-                  <img src={item.img} alt={item.alt} width="150" height="150" />
+                  <img
+                    src={item.img}
+                    alt={item.alt}
+                    width="150"
+                    height="150"
+                    loading="lazy"
+                  />
 
                   <p className="text-sm">
                     <span>{item.rating}</span>
