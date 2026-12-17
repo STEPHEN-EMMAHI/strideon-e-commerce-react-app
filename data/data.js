@@ -81,11 +81,6 @@ export const featured_items = [
 export const activity_items = [
   {
     id: crypto.randomUUID(),
-    img: jogging,
-    alt: "A photo of a man jogging",
-  },
-  {
-    id: crypto.randomUUID(),
     img: dressInStyle,
     alt: "A photo of a lady dressed in style",
   },
@@ -93,5 +88,10 @@ export const activity_items = [
     id: crypto.randomUUID(),
     img: dressInStyleTwo,
     alt: "A photo of a lady dresses in style",
+  },
+  {
+    id: crypto.randomUUID(),
+    img: jogging,
+    alt: "A photo of a man jogging",
   },
 ];
