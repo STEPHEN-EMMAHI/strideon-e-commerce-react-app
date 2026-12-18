@@ -76,7 +76,7 @@ export default function Home() {
         <Footer>
           <NavLink to="/products">Explore New Arrivals</NavLink>
           <NavLink to="/about">About</NavLink>
-          <p>Contact</p>
+          <NavLink to="/contact">Contact Us</NavLink>
           <NavLink to="/" onClick={scrollToTop}>
             Home
           </NavLink>
