@@ -42,7 +42,7 @@ export default function HamburgerMenu() {
           <NavLink to="/products">New Arrivals</NavLink>
           <NavLink to="/products">Featured Products</NavLink>
           <NavLink to="/about">About Us</NavLink>
-          <NavLink to="/">Contact Us</NavLink>
+          <NavLink to="/contact">Contact Us</NavLink>
           <NavLink to="/cart">My Cart</NavLink>
         </ul>
       </div>

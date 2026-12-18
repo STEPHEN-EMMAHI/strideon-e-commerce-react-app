@@ -1,10 +1,11 @@
 import { Route, Routes, useLocation } from "react-router";
+import { useEffect } from "react";
 
 import Home from "../pages/home/HomePage";
 import ShoppingCart from "../pages/ShoppingCartPage";
 import Products from "../pages/ProductsPage";
 import About from "../pages/about/About";
-import { useEffect } from "react";
+import Contact from "../pages/contact/Contact";
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
         <Route path="/cart" element={<ShoppingCart />} />
         <Route path="/products" element={<Products />} />
         <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </>
   );

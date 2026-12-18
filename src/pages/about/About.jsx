@@ -1,16 +1,25 @@
 /* lucide react imports */
-import { Headset, ShieldCheck, Truck } from "lucide-react";
+import { ArrowRight, Headset, ShieldCheck, Truck } from "lucide-react";
 import { Target, Telescope } from "lucide-react";
+
+import { NavLink } from "react-router";
 
 import aboutHeroImg from "../../assets/about-hero-image.png";
 import Reveal from "../../components/Reveal";
 import Footer from "../home/Footer";
-import { NavLink } from "react-router";
+import Logo from "../../components/Logo";
+import Cart from "../../components/Cart";
+import Button from "../../components/Button";
 
 export default function About() {
   return (
     <section>
-      <h3 className="text-center font-bold text-2xl w-fit p-4 mx-auto mt-4">
+      <div className="flex justify-between p-4">
+        <Logo />
+        <Cart />
+      </div>
+
+      <h3 className="text-center font-bold text-2xl w-fit p-4 mx-auto">
         About Us
       </h3>
 
@@ -34,6 +43,14 @@ export default function About() {
         your personality, confidence, and style.
       </p>
 
+      <div className="flex justify-center my-6">
+        <Button
+          classname={`border border-[#171717] p-3 rounded-2xl font-bold text-white bg-amber-900 inline-flex items-center gap-4`}
+        >
+          Explore Collection {<ArrowRight size={25} strokeWidth={2} />}
+        </Button>
+      </div>
+
       <div className="px-4 py-6">
         <h3 className="text-2xl mb-4">
           Every Great Journey Begins With a Single Step.
@@ -45,6 +62,7 @@ export default function About() {
         Today, we're more than just a shoe store.
       </div>
 
+      {/* purpose and direction */}
       <Reveal>
         <div className="px-4 mx-4">
           <h3 className="text-center p-4 text-2xl">
@@ -103,6 +121,7 @@ export default function About() {
       <Reveal>
         <Footer>
           <NavLink to="/">Home</NavLink>
+          <NavLink to="/contact">Contact Us</NavLink>
           <small className="block text-center">
             &copy; Copyright {new Date().getFullYear()}
           </small>
