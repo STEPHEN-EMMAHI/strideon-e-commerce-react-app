@@ -1,23 +1,26 @@
 import { Route, Routes, useLocation } from "react-router";
-import { useEffect } from "react";
+import { useEffect, lazy, Suspense } from "react";
 
-import Home from "../pages/home/HomePage";
-import ShoppingCart from "../pages/ShoppingCartPage";
-import Products from "../pages/ProductsPage";
-import About from "../pages/about/About";
-import Contact from "../pages/contact/Contact";
+/* lazy load imports */
+const Home = lazy(() => import("../pages/home/HomePage"));
+const ShoppingCart = lazy(() => import("../pages/ShoppingCartPage"));
+const Products = lazy(() => import("../pages/ProductsPage"));
+const About = lazy(() => import("../pages/about/About"));
+const Contact = lazy(() => import("../pages/contact/Contact"));
 
 export default function App() {
   return (
     <>
       <ScrollToTop />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/cart" element={<ShoppingCart />} />
-        <Route path="/products" element={<Products />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
-      </Routes>
+      <Suspense fallback={<div>Loading page...</div>}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/cart" element={<ShoppingCart />} />
+          <Route path="/products" element={<Products />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </Suspense>
     </>
   );
 }

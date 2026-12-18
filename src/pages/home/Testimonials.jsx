@@ -54,13 +54,13 @@ export default function Testimonials() {
             >
               <img
                 src={customer.picture.medium}
-                alt={customer.alt}
+                alt="A picture of a customer"
                 className="rounded-full"
                 width="100"
                 height="100"
                 loading="lazy"
               />
-              <h4>{customer.name.first}</h4>
+              <p>{customer.name.first}</p>
               <p className="text-sm text-center">
                 {index === 0 && (
                   <span>

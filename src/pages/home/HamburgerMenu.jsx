@@ -30,20 +30,39 @@ export default function HamburgerMenu() {
         className={`fixed inset-y-0 top-0 z-50 right-0 h-dvh w-screen overflow-y-auto transition-transform duration-200 bg-white ${openHamburgerMenu ? "translate-x-0" : "translate-x-full"}`}
       >
         <div className="flex justify-end p-8">
-          <button onClick={() => setOpenHamburgerMenu(false)}>
+          <button
+            aria-label="open hamburger"
+            onClick={() => setOpenHamburgerMenu(false)}
+          >
             <X size={36} strokeWidth={2} />
           </button>
         </div>
 
         <ul className="flex flex-col justify-center items-center gap-8 mt-16">
-          <NavLink to="/products">Shop All</NavLink>
-          <NavLink to="/products">Explore New Arrivals</NavLink>
-          <NavLink to="/products">Category</NavLink>
-          <NavLink to="/products">New Arrivals</NavLink>
-          <NavLink to="/products">Featured Products</NavLink>
-          <NavLink to="/about">About Us</NavLink>
-          <NavLink to="/contact">Contact Us</NavLink>
-          <NavLink to="/cart">My Cart</NavLink>
+          <li>
+            <NavLink to="/products">Shop All</NavLink>
+          </li>
+          <li>
+            <NavLink to="/products">Explore New Arrivals</NavLink>
+          </li>
+          <li>
+            <NavLink to="/products">Category</NavLink>
+          </li>
+          <li>
+            <NavLink to="/products">New Arrivals</NavLink>
+          </li>
+          <li>
+            <NavLink to="/products">Featured Products</NavLink>
+          </li>
+          <li>
+            <NavLink to="/about">About Us</NavLink>
+          </li>
+          <li>
+            <NavLink to="/contact">Contact Us</NavLink>
+          </li>
+          <li>
+            <NavLink to="/cart">My Cart</NavLink>
+          </li>
         </ul>
       </div>
     </>
