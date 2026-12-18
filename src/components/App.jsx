@@ -1,6 +1,9 @@
 import { Route, Routes, useLocation } from "react-router";
 import { useEffect, lazy, Suspense } from "react";
 
+/* lucide react imports */
+import { LoaderCircle } from "lucide-react";
+
 /* lazy load imports */
 const Home = lazy(() => import("../pages/home/HomePage"));
 const ShoppingCart = lazy(() => import("../pages/ShoppingCartPage"));
@@ -12,7 +15,13 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
-      <Suspense fallback={<div>Loading page...</div>}>
+      <Suspense
+        fallback={
+          <div className="h-screen flex items-center justify-center">
+            <LoaderCircle size={52} color="black" className="animate-spin" />
+          </div>
+        }
+      >
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/cart" element={<ShoppingCart />} />
