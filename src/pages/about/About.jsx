@@ -5,9 +5,9 @@ import Reveal from "../../components/Reveal";
 export default function About() {
   return (
     <section>
-      <p className="text-center font-bold text-white bg-amber-800 rounded-2xl w-fit p-4 mx-auto mt-8">
+      <h3 className="text-center font-bold text-2xl w-fit p-4 mx-auto mt-8">
         About Us
-      </p>
+      </h3>
 
       <div className="flex">
         <h2 className="font-bold text-3xl px-4 leading-snug mt-8 text-amber-800">
@@ -48,13 +48,22 @@ export default function About() {
 
       <div>
         <Reveal>
-          <h3>Mission And Vision</h3>
+          <div className="flex">
+            <div>
+              <h3>Mission</h3>
+              <p></p>
+            </div>
+            <div>
+              <h3>Vision</h3>
+              <p></p>
+            </div>
+          </div>
         </Reveal>
       </div>
 
       <Reveal>
         {/* why shop with us */}
-        <section className="mt-18 px-4 text-sm">
+        <section className="mt-18 px-4 text-sm mb-8">
           <h2 className="text-center">Why Shop With Us</h2>
 
           <div className="grid grid-cols-3 pt-8 gap-3">
