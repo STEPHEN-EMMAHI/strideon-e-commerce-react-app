@@ -4,7 +4,7 @@ import { Target, Telescope } from "lucide-react";
 
 import { NavLink } from "react-router";
 
-import aboutHeroImg from "../../assets/about-hero-image.png";
+import aboutHeroImg from "../../assets/about-hero-image.webp";
 import Reveal from "../../components/Reveal";
 import Footer from "../home/Footer";
 import Logo from "../../components/Logo";
@@ -35,6 +35,7 @@ export default function About() {
           className="p-4"
           height="240"
           width="240"
+          loading="lazy"
         />
       </div>
 
