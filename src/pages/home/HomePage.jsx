@@ -8,8 +8,14 @@ import NavBar from "./NavBar";
 import Testimonials from "./Testimonials";
 import Reveal from "../../components/Reveal";
 import Activity from "./Activity";
+import { NavLink } from "react-router";
 
 export default function Home() {
+  // scroll to top when home button is pressed
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <div className="bg-[##F8F5F0]">
       <header>
@@ -67,7 +73,17 @@ export default function Home() {
       </main>
 
       <Reveal>
-        <Footer />
+        <Footer>
+          <NavLink to="/products">Explore New Arrivals</NavLink>
+          <NavLink to="/about">About</NavLink>
+          <p>Contact</p>
+          <NavLink to="/" onClick={scrollToTop}>
+            Home
+          </NavLink>
+          <small className="block text-center">
+            &copy; Copyright {new Date().getFullYear()}
+          </small>
+        </Footer>
       </Reveal>
     </div>
   );
