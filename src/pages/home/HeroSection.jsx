@@ -1,5 +1,5 @@
 import Button from "../../components/Button";
-import heroImg from "../../assets/heroImg.png";
+import heroImg from "../../assets/heroImg.webp";
 
 /* lucide react imports */
 import { ArrowRight } from "lucide-react";

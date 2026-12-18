@@ -1,18 +1,18 @@
-import sneaker from "../src/assets/sneakers.png";
-import sandal from "../src/assets/sandals.png";
-import heel from "../src/assets/heels.png";
-import formalShoe from "../src/assets/formal shoe.png";
+import sneaker from "../src/assets/sneakers.webp";
+import sandal from "../src/assets/sandals.webp";
+import heel from "../src/assets/heels.webp";
+import formalShoe from "../src/assets/formal shoe.webp";
 
 /* feaatured shoes imports */
-import risii from "../src/assets/risii-featured.png";
-import decoWomen from "../src/assets/deco-women-featured.png";
-import formalShoeFeatured from "../src/assets/formal-shoe-featured.png";
-import havanaFeaturedHeel from "../src/assets/heels-havana-featured.png";
+import risii from "../src/assets/risii-featured.webp";
+import decoWomen from "../src/assets/deco-women-featured.webp";
+import formalShoeFeatured from "../src/assets/formal-shoe-featured.webp";
+import havanaFeaturedHeel from "../src/assets/heels-havana-featured.webp";
 
 /* activity picture imports */
-import jogging from "../src/assets/jogging-one-activity.jpg";
-import dressInStyle from "../src/assets/dress-in-style-activity.jpg";
-import dressInStyleTwo from "../src/assets/dress-in-style-two-activity.jpg";
+import jogging from "../src/assets/jogging-one-activity.webp";
+import dressInStyle from "../src/assets/dress-in-style-activity.webp";
+import dressInStyleTwo from "../src/assets/dress-in-style-two-activity.webp";
 
 export const category_items = [
   {
