@@ -97,20 +97,20 @@ export default function About() {
         </div>
       </nav>
 
-      <h2 className="text-center font-bold text-2xl w-fit p-4 mx-auto">
+      <h2 className="text-center font-bold text-2xl w-fit px-4 mx-auto">
         About Us
       </h2>
 
       <div className="flex">
-        <h2 className="font-bold text-3xl px-4 leading-snug mt-8 text-amber-800">
-          More Than Shoes.{" "}
+        <h2 className="font-bold text-3xl px-2 leading-snug mt-8 text-amber-800">
+          More Than Shoes.
           <span className="block text-black">A statement Of Style.</span>
         </h2>
 
         <img
           src={aboutHeroImg}
           alt="A photo image of a shoe"
-          className="p-4"
+          className="p-3"
           height="240"
           width="240"
           loading="lazy"
