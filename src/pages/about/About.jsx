@@ -1,8 +1,10 @@
 /* lucide react imports */
-import { ArrowRight, Headset, ShieldCheck, Truck } from "lucide-react";
+import { ArrowRight, Headset, Menu, ShieldCheck, Truck, X } from "lucide-react";
 import { Target, Telescope } from "lucide-react";
 
 import { NavLink } from "react-router";
+import { useEffect } from "react";
+import { useStore } from "../../store/useStore";
 
 import aboutHeroImg from "../../assets/about-hero-image.webp";
 import Reveal from "../../components/Reveal";
@@ -10,18 +12,94 @@ import Footer from "../home/Footer";
 import Logo from "../../components/Logo";
 import Cart from "../../components/Cart";
 import Button from "../../components/Button";
+import HamburgerMenu from "../home/HamburgerMenu";
 
 export default function About() {
+  const isOpenHambuger = useStore((state) => state.isOpenHamburgerMenu);
+  const closeHambuger = useStore((state) => state.closeHambugerMenu);
+  const openHamburger = useStore((state) => state.openHamburgerMenu);
+
+  useEffect(() => {
+    if (isOpenHambuger) document.body.style.overflow = "hidden";
+
+    return () => (document.body.style.overflow = "");
+  }, [isOpenHambuger]);
+
   return (
     <section>
-      <div className="flex justify-between p-4">
+      <nav className="sticky left-0 top-0 flex justify-between py-6 px-4 items-center">
         <Logo />
-        <Cart />
-      </div>
+        <div className="flex gap-4 items-center">
+          <Cart />
+          <HamburgerMenu>
+            <button
+              type="button"
+              aria-label="toggle menu"
+              aria-expanded={isOpenHambuger}
+              onClick={openHamburger}
+            >
+              <Menu size={28} strokeWidth={2} />
+            </button>
 
-      <h3 className="text-center font-bold text-2xl w-fit p-4 mx-auto">
+            <div
+              className={`fixed inset-y-0 top-0 z-50 right-0 h-dvh w-screen overflow-y-auto transition-transform duration-200 bg-white ${isOpenHambuger ? "translate-x-0" : "translate-x-full"}`}
+            >
+              <div className="flex justify-end p-8">
+                <button aria-label="open hamburger" onClick={closeHambuger}>
+                  <X size={36} strokeWidth={2} />
+                </button>
+              </div>
+
+              <ul className="flex flex-col justify-center items-center gap-8 mt-16">
+                <li>
+                  <NavLink to="/products" onClick={closeHambuger}>
+                    Shop All
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/products" onClick={closeHambuger}>
+                    Explore New Arrivals
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/products" onClick={closeHambuger}>
+                    Category
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/products" onClick={closeHambuger}>
+                    New Arrivals
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/products" onClick={closeHambuger}>
+                    Featured Products
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/contact" onClick={closeHambuger}>
+                    Contact Us
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/cart" onClick={closeHambuger}>
+                    My Cart
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink to="/" onClick={closeHambuger}>
+                    Home
+                  </NavLink>
+                </li>
+              </ul>
+            </div>
+          </HamburgerMenu>
+        </div>
+      </nav>
+
+      <h2 className="text-center font-bold text-2xl w-fit p-4 mx-auto">
         About Us
-      </h3>
+      </h2>
 
       <div className="flex">
         <h2 className="font-bold text-3xl px-4 leading-snug mt-8 text-amber-800">
